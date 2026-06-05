@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Team Operation Roster</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #070b14;
+  color: white;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  height: 320px;
+  background: url("https://images.unsplash.com/photo-1520975916090-3105956dac38") center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.65);
+}
+
+.hero h1 {
+  position: relative;
+  font-size: 55px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.hero span {
+  color: #00e5ff;
+}
+
+/* SUBTITLE */
+.subtitle {
+  text-align: center;
+  margin: 25px 0;
+  font-size: 22px;
+  color: #aaa;
+  letter-spacing: 2px;
+}
+
+/* GRID */
+.container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  padding: 30px;
+}
+
+/* TEAM CARD */
+.team {
+  background: linear-gradient(145deg, #0f172a, #0b1222);
+  border-left: 6px solid #00e5ff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 0 25px rgba(0,229,255,0.25);
+}
+
+/* TEAM TITLE */
+.team h2 {
+  margin: 0 0 15px 0;
+  color: #00e5ff;
+  font-size: 28px;
+  text-transform: uppercase;
+}
+
+/* MEMBER ROW */
+.member {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid #1f2937;
+  font-size: 18px;
+  color: #e5e7eb;
+}
+
+.member:last-child {
+  border-bottom: none;
+}
+
+/* MEMBER LOGO */
+.member img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid #00e5ff;
+}
+
+/* BOTTOM LOGO */
+.logo {
+  position: fixed;
+  bottom: 15px;
+  left: 15px;
+  background: #0f172a;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid #00e5ff;
+}
+
+.logo a {
+  color: #00e5ff;
+  text-decoration: none;
+  font-weight: bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="hero">
+  <h1>TEAM <span>OPERATION</span> ROSTER</h1>
+</div>
+
+<div class="subtitle">
+  PLEASE WELCOME OUR 4 ELITE TEAMS
+</div>
+
+<div class="container">
+
+  <!-- TEAM 1 -->
+  <div class="team">
+    <h2>TEAM STRIKE</h2>
+    <div class="member"><img src="https://i.imgur.com/8Km9tLL.png"> Zombel</div>
+    <div class="member"><img src="https://i.imgur.com/8Km9tLL.png"> Haruka</div>
+    <div class="member"><img src="https://i.imgur.com/8Km9tLL.png"> Arrow</div>
+    <div class="member"><img src="https://i.imgur.com/8Km9tLL.png"> ShadowX</div>
+  </div>
+
+  <!-- TEAM 2 -->
+  <div class="team">
+    <h2>TEAM DEFENSE</h2>
+    <div class="member"><img src="https://i.imgur.com/8Km9tLL.png"> Guardian</div>
+    <div class="member"><img src="https://i.imgur.com/8Km9tLL.png"> Infinity</div>
+    <div class="member"><img src="https://i.imgur.com/8Km9tLL.png"> TyroX</div>
+    <div class="member"><img src="https://i.imgur.com/8Km9tLL.png"> IronWall</div>
+  </div>
+
+  <!-- TEAM 3 -->
+  <div class="team">
+    <h2>TEAM RECON</h2>
+    <div class="member"><img src="https://i.imgur.com/8Km9tLL.png"> NanamieHE</div>
+    <div class="member"><img src="https://i.imgur.com/8Km9tLL.png"> YoZoRa2</div>
+    <div class="member"><img src="https://i.imgur.com/8Km9tLL.png"> Magmal</div>
+    <div class="member"><img src="https://i.imgur.com/8Km9tLL.png"> NightScout</div>
+  </div>
+
+  <!-- TEAM 4 -->
+  <div class="team">
+    <h2>TEAM ELITE</h2>
+    <div class="member"><img src="https://i.imgur.com/8Km9tLL.png"> GOATZILA</div>
+    <div class="member"><img src="https://i.imgur.com/8Km9tLL.png"> Xorea</div>
+    <div class="member"><img src="https://i.imgur.com/8Km9tLL.png"> AKHI98</div>
+    <div class="member"><img src="https://i.imgur.com/8Km9tLL.png"> Phantom</div>
+  </div>
+
+</div>
+
+<!-- LOGO -->
+<div class="logo">
+  <a href="https://example.com" target="_blank">HKG LOGO</a>
+</div>
+
+</body>
+</html>
